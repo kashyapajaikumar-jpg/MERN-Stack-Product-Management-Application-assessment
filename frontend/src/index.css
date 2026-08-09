@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background-color: #ffffff;
+
+    color: #111827;
+}
+
+button,
+input {
+    font-family: inherit;
+}
